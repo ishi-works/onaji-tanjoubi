@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同じ誕生日の人は日本に何人？誕生日の人気順位がわかる｜ishiworks</title>
+<meta name="description" content="誕生日を選ぶと、同じ誕生日の人が日本に約何人いるか、366日の中で何番目に多い誕生日か、同じ日に生まれたのは何人かが分かります。厚生労働省の日別の出生数30年分で計算。2つの日付を比べるクイズつき。スマホのブラウザですぐ試せます。">
+<link rel="canonical" href="https://ishiworks.net/onaji-tanjoubi/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fdf6ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ishiworks.net">
+<meta property="og:url" content="https://ishiworks.net/onaji-tanjoubi/">
+<meta property="og:title" content="同じ誕生日の人は日本に何人？">
+<meta property="og:description" content="いちばん多い誕生日は9月25日。あなたの誕生日は366日の中で何位？ 公式の出生数30年分で調べられます。">
+<meta property="og:image" content="https://ishiworks.net/onaji-tanjoubi/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"同じ誕生日の人は日本に何人？","url":"https://ishiworks.net/onaji-tanjoubi/","description":"誕生日を選ぶと、同じ誕生日の人数と、366日の中での順位が分かるページ。2つの日付のどちらが多いかを当てるクイズつき。","applicationCategory":"GameApplication","operatingSystem":"Any","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"publisher":{"@type":"Organization","name":"ishiworks","url":"https://ishiworks.net/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WRWCQLC3NX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){try{var k="iw_notrack",q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem(k,"1");if(/[?&]notrack=0/.test(q))localStorage.removeItem(k);if(location.hostname!=="ishiworks.net"||localStorage.getItem(k)==="1")window["ga-disable-G-WRWCQLC3NX"]=true}catch(e){}})();gtag("js",new Date());gtag("config","G-WRWCQLC3NX");</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6886239413739998" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1><span class="nb">同じ誕生日の人は</span><span class="nb">日本に何人？</span></h1>
+<p class="lead">誕生日を選ぶと、同じ誕生日の人の数と、366日の中で何番目に多い誕生日かが分かります。</p>
+<p class="today" id="today" hidden></p>
+
+<section class="panel" id="input">
+<div class="row">
+<label>月<select id="m"><option value="">--</option></select></label>
+<label>日<select id="d"><option value="">--</option></select></label>
+<label>生まれた年（なくてもOK）<select id="y"><option value="">選ばない</option></select></label>
+</div>
+<p class="err" id="err" role="alert"></p>
+<button class="go" id="go">何人いるか調べる</button>
+<p class="sub">入力した誕生日は保存しません。計算はこのブラウザの中だけで行い、どこにも送りません。</p>
+</section>
+
+<section class="panel" id="result" aria-live="polite" tabindex="-1"></section>
+
+<h2>366日の地図</h2>
+<p class="note">1996〜2025年に生まれた人の合計。色が濃い日ほど多く、マスを押すと人数が出ます。</p>
+<div class="map" id="map" role="img" aria-label="366日の出生数を色の濃さで表した表。数字は読みもののページにあります"></div>
+<div class="legend"><span>少ない</span><span class="g"></span><span>多い</span></div>
+<p id="tip" aria-live="polite"></p>
+
+<h2 id="quiz">クイズ：どっちの誕生日が多い？</h2>
+<section class="panel">
+<div class="score"><span id="streak">連続 0問</span><span id="best"></span></div>
+<div class="vs"><button class="card" id="a"></button><button class="card" id="b"></button></div>
+<p id="gmsg" aria-live="polite">多いと思うほうを押してください。</p>
+<div class="btns" id="gbtn" hidden></div>
+</section>
+
+<h2>誕生日の数にはかたよりがある</h2>
+<ul>
+<li>いちばん多いのは<b>9月25日</b>、2位は<b>12月25日</b>。</li>
+<li>うるう日の2月29日をのぞくと、いちばん少ないのは<b>1月1日</b>。9月25日の約6割です。</li>
+<li>4月2日は13位なのに、前の日の<b>4月1日は354位</b>。4月1日生まれまでが1つ上の学年になります。</li>
+<li>日曜日に生まれる人は、火曜日より約34%少なくなっています。</li>
+</ul>
+<p><a href="data.html">順位の表、曜日のちがい、計算のしかたと出典</a></p>
+<p class="note">出典：「人口動態調査」（厚生労働省）（e-Stat）を加工して作成。人口は総務省統計局「人口推計」（2026年7月1日現在、1億2,259万5千人）。</p>
+<nav class="links"><a href="data.html">順位の表と出典</a><a href="https://ishiworks.net/">ishiworks.net トップ</a><a href="https://ishiworks.net/ningen-ni-naru-made/">人間になるまで</a><a href="https://ishiworks.net/ichitou-made/">1等まで何年？</a><a href="https://ishiworks.net/privacy.html">プライバシーポリシー</a><a href="https://ishiworks.net/contact.html">運営者・お問い合わせ</a></nav>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

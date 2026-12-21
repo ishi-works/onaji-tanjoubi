@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+body{background:#fdf6ee;color:#33232b;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;position:relative}
+h1{position:absolute;left:70px;top:48px;margin:0;font-size:80px;font-weight:900;line-height:1.2}
+p{position:absolute;left:72px;top:262px;margin:0;font-size:34px;font-weight:700}
+p b{color:#a3164a}
+.map{position:absolute;left:72px;right:72px;top:340px;display:grid;grid-template-columns:repeat(31,1fr);gap:3px}
+.map i{height:17px;border-radius:3px}
+.u{position:absolute;right:72px;bottom:16px;font-size:22px;color:#745f68}
+</style></head><body>
+<h1>同じ誕生日の人は<br>日本に何人？</h1>
+<p>1位は<b>9月25日</b>。あなたの誕生日は366日の中で何位？</p>
+<div class="map" id="map"></div><div class="u">ishiworks.net/onaji-tanjoubi</div>
+<div hidden id="stub"></div>
+<script src="../data.js"></script>
+<script>
+const B=BIRTHS,C='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_',ML=[31,29,31,30,31,30,31,31,30,31,30,31],S={};let p=0;
+for(let y=B.y0;y<=B.y1;y++)for(let m=0;m<12;m++)for(let d=1;d<=(m==1&&y%4?28:ML[m]);d++){S[m*100+d]=(S[m*100+d]||0)+C.indexOf(B.daily[p])*64+C.indexOf(B.daily[p+1])+900;p+=2}
+const ST=[[251,227,234],[240,163,189],[214,69,122],[143,15,63],[79,5,35]];
+const col=v=>{const x=Math.max(0,Math.min(1,(v-55000)/41000))*4,i=Math.min(3,Math.floor(x)),f=x-i;return `rgb(${ST[i].map((c,j)=>c+(ST[i+1][j]-c)*f)})`};
+let h='';for(let m=0;m<12;m++)for(let d=1;d<=31;d++)h+=d<=ML[m]?`<i style="background:${col(S[m*100+d])}"></i>`:'<i></i>';map.innerHTML=h;
+</script></body></html>
